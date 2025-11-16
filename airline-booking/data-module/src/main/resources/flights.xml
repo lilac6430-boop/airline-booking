@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flightList>
+    <flight>
+        <flightNumber>SU-1001</flightNumber>
+        <destination>Москва</destination>
+        <departureTime>2024-01-15T08:00:00</departureTime>
+        <price>7500.0</price>
+        <availableSeats>150</availableSeats>
+    </flight>
+    <flight>
+        <flightNumber>SU-1002</flightNumber>
+        <destination>Санкт-Петербург</destination>
+        <departureTime>2024-01-15T10:30:00</departureTime>
+        <price>6800.0</price>
+        <availableSeats>120</availableSeats>
+    </flight>
+    <flight>
+        <flightNumber>SU-1003</flightNumber>
+        <destination>Сочи</destination>
+        <departureTime>2024-01-15T14:15:00</departureTime>
+        <price>9200.0</price>
+        <availableSeats>80</availableSeats>
+    </flight>
+    <flight>
+        <flightNumber>SU-1004</flightNumber>
+        <destination>Новосибирск</destination>
+        <departureTime>2024-01-15T16:45:00</departureTime>
+        <price>12500.0</price>
+        <availableSeats>200</availableSeats>
+    </flight>
+    <flight>
+        <flightNumber>SU-1005</flightNumber>
+        <destination>Москва</destination>
+        <departureTime>2024-01-15T20:00:00</departureTime>
+        <price>7100.0</price>
+        <availableSeats>90</availableSeats>
+    </flight>
+</flightList>
